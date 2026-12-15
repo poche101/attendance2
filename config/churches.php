@@ -17,7 +17,7 @@ return [
   'The Prolific Group (TPG)'=>['The Empowered Cell','Virtue','The Aheadship Cell','Excellent Cell (Incubation)'],
   'Professional House of Grace Group'=>['Professionals 4','Prof 4 Phronesis','Prof 4 Pleroma','Prof 4 Zoe','Royal Dynasty Spring Cell','Royal Dynasty Cell 2'],
   'Ezer Kenegdo Cell'=>['Ezer Kenegdo Cell'],
-  'Sunrise Church'=>['Sunrise Church'],
+  'Sunrise Church'=>['Triumphant Cell','Victory Cell','Charisma Cell','Professionals Cell','Pearl Cell','Zion Cell'],
   'Not in a Group'=>[]],
   // Registration toggle: which groups belong to which tab. 'extra' = an extra option added to the end of every cell/church dropdown in that tab
   'sections'=>[
